@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="venue-lock" content="iYVaWVd7hHdDh5voJ0Qg4Q== 600000">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1640">
+<meta name="description" content="Walk around an unofficial recreation of the WCDP2025 venue in Sharm El Sheikh, Egypt. WCDP2025の会場を歩いて回れる、非公式の再現です。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1640'/%3E%3Cpath d='M6 22c4-4 6-4 10 0s6 4 10 0M6 15c4-4 6-4 10 0s6 4 10 0' fill='none' stroke='%238ed0e8' stroke-width='3'/%3E%3C/svg%3E">
+<title>WCDP2025 バーチャル会場</title>
+<style>:root{--navy:#0f1640;--panel:#0f1640d6;--sky:#8ed0e8;--soft:#cfd6f3;--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark}*{box-sizing:border-box}[hidden]{display:none!important}html,body{background:var(--navy);color:#fff;height:100%;margin:0;font:15px/1.6 Yu Gothic UI,Hiragino Sans,Noto Sans JP,Segoe UI,system-ui,sans-serif;overflow:hidden}body>canvas{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;display:block}body>canvas:active{cursor:grabbing}button{font:inherit;color:inherit;cursor:pointer;background:#ffffff1f;border:0;border-radius:8px;padding:8px 14px}button:hover{background:#ffffff38}button.main{background:var(--sky);color:var(--navy);font-weight:700}button.main:hover{background:#b4e2f2}:focus-visible{outline-offset:2px;outline:2px solid #fff}.link{text-underline-offset:3px;color:var(--soft);background:0 0;padding:4px 0;text-decoration:underline}.link:hover{color:#fff;background:0 0}h1{text-wrap:balance;margin:0;font-size:24px;line-height:1.3}p{margin:0}#enter{z-index:5;background:#0f16409e;place-items:center;padding:20px;display:grid;position:fixed;inset:0;overflow:auto}body:not(.in)>canvas{filter:blur(5px)}#enter>div{background:var(--navy);border-radius:14px;gap:16px;width:min(440px,100%);padding:26px;display:grid}#enter .note{color:var(--soft);font-size:13px}#loading span{background:#2b3570;border-radius:2px;height:4px;margin-top:8px;display:block;overflow:hidden}#loading i{background:var(--sky);width:0;height:100%;display:block}#ready,#who,#lock{gap:12px;display:grid}#enter label{color:var(--soft);font-size:13px}#name,#phrase{width:100%;font:inherit;color:#fff;background:#1b2560;border:1px solid #46539c;border-radius:8px;margin-top:4px;padding:10px 12px;display:block}#name::placeholder{color:#aab4e0}#colors{gap:10px;display:flex}#colors button{border-radius:50%;width:30px;height:30px;padding:0}#colors button[aria-pressed=true]{outline-offset:2px;outline:3px solid #fff}.row{flex-wrap:wrap;gap:10px;display:flex}.row>button{white-space:nowrap;flex:1;padding:12px 14px}body:not(.in) .hud{display:none!important}#panel{left:max(14px,env(safe-area-inset-left));background:var(--panel);border-radius:12px;flex-direction:column;width:236px;max-height:calc(100dvh - 28px);padding:10px 12px;display:flex;position:fixed;top:14px;overflow:auto}#panel summary{cursor:pointer;font-weight:700}#now{color:var(--sky);font-size:13px}#places{gap:1px;margin:6px 0;display:grid}#places button{text-align:left;background:0 0;border-radius:6px;padding:2px 8px;font-size:13px}#places button:hover{background:#ffffff24}#places button.on{background:var(--sky);color:var(--navy);font-weight:700}#help{color:var(--soft);font-size:12px;line-height:1.55}#novr{color:var(--soft);margin-top:6px;font-size:12px}#top{right:max(14px,env(safe-area-inset-right));align-items:center;gap:8px;font-size:13px;display:flex;position:fixed;top:14px}#top>*{background:var(--panel);border-radius:20px;padding:6px 14px}#talk{left:50%;bottom:max(16px,env(safe-area-inset-bottom));background:var(--panel);border-radius:12px;gap:8px;width:min(560px,100vw - 28px);padding:12px 14px;display:grid;position:fixed;translate:-50%}#talk b{font-size:14px;line-height:1.4;display:block}#talk small{color:var(--soft)}#talk div{flex-wrap:wrap;align-items:center;gap:8px;display:flex}#page{text-align:center;font-variant-numeric:tabular-nums;min-width:58px}#talk .end{margin-left:auto}#toast{background:var(--panel);opacity:0;pointer-events:none;border-radius:18px;width:max-content;max-width:min(540px,100vw - 28px);padding:8px 18px;font-size:13px;transition:opacity .3s;position:fixed;top:64px;left:50%;translate:-50%}#toast.show{opacity:1}#stick{left:max(22px,env(safe-area-inset-left));bottom:max(24px,env(safe-area-inset-bottom));touch-action:none;background:#0f164073;border:2px solid #ffffff59;border-radius:50%;width:116px;height:116px;position:fixed}#stick i{background:#ffffffb3;border-radius:50%;position:absolute;inset:32px}dialog{background:var(--navy);color:#fff;border:0;border-radius:14px;max-width:min(560px,100vw - 28px);padding:22px}dialog::backdrop{background:#06091ec2}#about h2{margin:0 0 10px;font-size:18px}#aboutBody{gap:10px;margin-bottom:16px;display:grid}#zoom{max-width:96vw;max-height:96dvh;padding:12px;overflow:auto}#sheet{width:-moz-fit-content;width:fit-content;margin:auto;position:relative}#sheet img{border-radius:6px;max-width:100%;height:auto;display:block}#sheet video{object-fit:fill;position:absolute}#zoom.fit #sheet img{max-height:calc(96dvh - 128px)}#zoom header{z-index:1;background:var(--navy);justify-content:flex-end;align-items:center;gap:8px;padding-bottom:10px;display:flex;position:sticky;top:0}#zoomNav{font-variant-numeric:tabular-nums;align-items:center;gap:8px;margin-right:auto;display:flex}#zoom p{color:var(--soft);padding:10px 4px;font-size:13px}@media (pointer:coarse){#talk{width:min(560px,100vw - 180px);left:auto;right:14px;translate:none}#talk .full{display:none}#talk b{-webkit-line-clamp:2;-webkit-box-orient:vertical;display:-webkit-box;overflow:hidden}}@media (max-width:760px){#panel{width:190px}#top{flex-direction:column;align-items:flex-end}#toast{top:150px}h1{font-size:21px}}@media (prefers-reduced-motion:reduce){#toast{transition:none}}</style>
+  <script type="module" crossorigin src="./assets/index-rkuvhCue.js"></script>
+</head>
+<body>
+<section id="enter" aria-labelledby="t1">
+  <div>
+    <h1 id="t1" data-t="title"></h1>
+    <p data-t="lead"></p>
+    <form id="lock" hidden>
+      <label><span data-t="phrase"></span><input id="phrase" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>
+      <button class="main" data-t="open"></button>
+      <p id="answer" role="status"></p>
+    </form>
+    <div id="loading"><p id="state" data-t="loading"></p><span><i></i></span></div>
+    <form id="ready" hidden>
+      <div id="who">
+        <p id="count"></p>
+        <label><span data-t="name"></span><input id="name" maxlength="20" autocomplete="nickname"></label>
+        <div id="colors" role="group"></div>
+      </div>
+      <div class="row"><button id="join" class="main" data-t="together"></button><button id="solo"></button></div>
+      <p id="privacy" class="note" data-t="privacy"></p>
+    </form>
+    <p class="note" data-t="unofficial"></p>
+    <button type="button" class="link lang" style="justify-self:start"></button>
+  </div>
+</section>
+
+<details id="panel" class="hud" open>
+  <summary data-t="places"></summary>
+  <p id="now"></p>
+  <nav id="places" data-label="places"></nav>
+  <p id="help"></p>
+  <p id="novr" data-t="helpVr"></p>
+</details>
+<div id="top" class="hud">
+  <span id="crowd" role="status" hidden></span>
+  <button type="button" class="lang"></button>
+  <button type="button" id="aboutOpen" data-t="about"></button>
+</div>
+<section id="talk" class="hud" hidden>
+  <p><b></b><small class="full"></small></p>
+  <div>
+    <button type="button" id="prev" data-label="prev">◀</button><span id="page"></span><button type="button" id="next" data-label="next">▶</button>
+    <small id="mode"></small>
+    <button type="button" id="follow" data-t="follow" hidden></button>
+    <button type="button" id="big" class="end" data-t="zoom"></button>
+  </div>
+</section>
+<div id="toast" class="hud" role="status"></div>
+<div id="stick" class="hud" hidden><i></i></div>
+
+<dialog id="about"><h2 data-t="about"></h2><div id="aboutBody"></div><button type="button" class="close" data-t="close"></button></dialog>
+<dialog id="zoom">
+  <header><div id="zoomNav"><button type="button" id="zoomPrev" data-label="prev">◀</button><span id="zoomPage"></span><button type="button" id="zoomNext" data-label="next">▶</button></div><button type="button" class="close" data-t="close"></button></header>
+  <div id="sheet"><img alt=""></div><p></p>
+</dialog>
+</body>
+</html>
